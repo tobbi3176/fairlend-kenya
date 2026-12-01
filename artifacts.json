@@ -1,0 +1,640 @@
+{
+ "meta": {
+  "source": "FinAccess 2024 (reduced extract)",
+  "rows_raw": 20871,
+  "rows_used": 19750,
+  "minors_excluded": 1121,
+  "threshold": 0.4,
+  "label": "digital_credit_usage",
+  "ages": [
+   "18-25",
+   "26-35",
+   "36-45",
+   "46-55",
+   "Above 55"
+  ],
+  "counties": [
+   "Baringo",
+   "Bomet",
+   "Bungoma",
+   "Busia",
+   "Elgeyo-Marakwet",
+   "Embu",
+   "Garissa",
+   "Homabay",
+   "Isiolo",
+   "Kajiado",
+   "Kakamega",
+   "Kericho",
+   "Kiambu",
+   "Kilifi",
+   "Kirinyaga",
+   "Kisii",
+   "Kisumu",
+   "Kitui",
+   "Kwale",
+   "Laikipia",
+   "Lamu",
+   "Machakos",
+   "Makueni",
+   "Mandera",
+   "Marsabit",
+   "Meru",
+   "Migori",
+   "Mombasa",
+   "Murang'a",
+   "Nairobi City",
+   "Nakuru",
+   "Nandi",
+   "Narok",
+   "Nyamira",
+   "Nyandarua",
+   "Nyeri",
+   "Samburu",
+   "Siaya",
+   "Taita-Taveta",
+   "Tana River",
+   "Tharaka-Nithi",
+   "Trans Nzoia",
+   "Turkana",
+   "Uasin Gishu",
+   "Vihiga",
+   "Wajir",
+   "West Pokot"
+  ],
+  "test_rows": 4938
+ },
+ "descriptive": {
+  "overall": 39.92164731158091,
+  "by_gender": {
+   "Man": 43.060242145960466,
+   "Woman": 36.96606970167525
+  },
+  "gap_pp": 6.094172444285213,
+  "gap_ci": [
+   4.033341287980044,
+   8.210477444192833
+  ],
+  "by_age_gender": {
+   "18-25": {
+    "Woman": 28.825986964021066,
+    "Man": 35.33421347529944
+   },
+   "26-35": {
+    "Woman": 49.492387178801366,
+    "Man": 55.59276340343716
+   },
+   "36-45": {
+    "Woman": 46.74439854651645,
+    "Man": 50.23776926739579
+   },
+   "46-55": {
+    "Woman": 39.94382594551896,
+    "Man": 42.184242030258865
+   },
+   "Above 55": {
+    "Woman": 14.525396729398018,
+    "Man": 23.246884361429863
+   }
+  },
+  "by_county": [
+   {
+    "county": "Garissa",
+    "rate": 12.597351395632838,
+    "n": 282
+   },
+   {
+    "county": "Marsabit",
+    "rate": 13.62492167752595,
+    "n": 341
+   },
+   {
+    "county": "Tana River",
+    "rate": 14.449124554349163,
+    "n": 307
+   },
+   {
+    "county": "Lamu",
+    "rate": 18.516476373632695,
+    "n": 239
+   },
+   {
+    "county": "Wajir",
+    "rate": 18.90364425361467,
+    "n": 376
+   },
+   {
+    "county": "Kitui",
+    "rate": 23.084643536213022,
+    "n": 396
+   },
+   {
+    "county": "Mandera",
+    "rate": 23.12832755073645,
+    "n": 348
+   },
+   {
+    "county": "Nyamira",
+    "rate": 25.825576775261517,
+    "n": 463
+   },
+   {
+    "county": "West Pokot",
+    "rate": 26.411985712921116,
+    "n": 349
+   },
+   {
+    "county": "Bomet",
+    "rate": 26.780531254942268,
+    "n": 499
+   },
+   {
+    "county": "Kilifi",
+    "rate": 28.001318964950485,
+    "n": 504
+   },
+   {
+    "county": "Makueni",
+    "rate": 29.478561071020216,
+    "n": 440
+   },
+   {
+    "county": "Samburu",
+    "rate": 29.99622760197277,
+    "n": 299
+   },
+   {
+    "county": "Laikipia",
+    "rate": 30.269006651204666,
+    "n": 361
+   },
+   {
+    "county": "Nyandarua",
+    "rate": 30.397314814366144,
+    "n": 406
+   },
+   {
+    "county": "Turkana",
+    "rate": 31.7005552060811,
+    "n": 388
+   },
+   {
+    "county": "Narok",
+    "rate": 33.438341000748295,
+    "n": 385
+   },
+   {
+    "county": "Kwale",
+    "rate": 33.637682084170514,
+    "n": 359
+   },
+   {
+    "county": "Busia",
+    "rate": 33.790994843693994,
+    "n": 369
+   },
+   {
+    "county": "Taita-Taveta",
+    "rate": 34.19217711964216,
+    "n": 374
+   },
+   {
+    "county": "Kirinyaga",
+    "rate": 34.63963178717353,
+    "n": 498
+   },
+   {
+    "county": "Siaya",
+    "rate": 34.91214639680123,
+    "n": 393
+   },
+   {
+    "county": "Isiolo",
+    "rate": 35.199331472352526,
+    "n": 277
+   },
+   {
+    "county": "Murang'a",
+    "rate": 37.590279130804575,
+    "n": 493
+   },
+   {
+    "county": "Kericho",
+    "rate": 37.66565894209937,
+    "n": 433
+   },
+   {
+    "county": "Bungoma",
+    "rate": 37.67973346539151,
+    "n": 495
+   },
+   {
+    "county": "Kisumu",
+    "rate": 39.05865318870161,
+    "n": 489
+   },
+   {
+    "county": "Migori",
+    "rate": 40.06871623398204,
+    "n": 511
+   },
+   {
+    "county": "Nyeri",
+    "rate": 40.108504497237426,
+    "n": 450
+   },
+   {
+    "county": "Meru",
+    "rate": 40.74637885325721,
+    "n": 611
+   },
+   {
+    "county": "Nakuru",
+    "rate": 41.08850570145307,
+    "n": 542
+   },
+   {
+    "county": "Homabay",
+    "rate": 41.35029580850081,
+    "n": 462
+   },
+   {
+    "county": "Tharaka-Nithi",
+    "rate": 42.02813249125514,
+    "n": 405
+   },
+   {
+    "county": "Embu",
+    "rate": 43.24302685914319,
+    "n": 467
+   },
+   {
+    "county": "Vihiga",
+    "rate": 44.282065148085955,
+    "n": 403
+   },
+   {
+    "county": "Kisii",
+    "rate": 44.97413615878406,
+    "n": 486
+   },
+   {
+    "county": "Kakamega",
+    "rate": 45.03884458769119,
+    "n": 539
+   },
+   {
+    "county": "Machakos",
+    "rate": 45.10450322939411,
+    "n": 477
+   },
+   {
+    "county": "Baringo",
+    "rate": 45.35674857447968,
+    "n": 360
+   },
+   {
+    "county": "Trans Nzoia",
+    "rate": 46.604084237589255,
+    "n": 149
+   },
+   {
+    "county": "Nairobi City",
+    "rate": 47.33701826261827,
+    "n": 613
+   },
+   {
+    "county": "Mombasa",
+    "rate": 49.457505998016686,
+    "n": 412
+   },
+   {
+    "county": "Kajiado",
+    "rate": 50.67021802454323,
+    "n": 404
+   },
+   {
+    "county": "Elgeyo-Marakwet",
+    "rate": 52.73064951164179,
+    "n": 411
+   },
+   {
+    "county": "Kiambu",
+    "rate": 55.13385945003031,
+    "n": 518
+   },
+   {
+    "county": "Uasin Gishu",
+    "rate": 55.69653408613577,
+    "n": 517
+   },
+   {
+    "county": "Nandi",
+    "rate": 56.227252519851426,
+    "n": 450
+   }
+  ],
+  "county_spread": 43.62990112421859,
+  "products": {
+   "Any loan": {
+    "Man": 65.48496666293501,
+    "Woman": 62.56494279581327
+   },
+   "Formal loan": {
+    "Man": 50.46502878880095,
+    "Woman": 42.290488883734334
+   },
+   "Digital credit": {
+    "Man": 43.060242145960466,
+    "Woman": 36.96606970167525
+   },
+   "Fuliza": {
+    "Man": 20.077556736758208,
+    "Woman": 16.806832804094523
+   },
+   "Hustler Fund": {
+    "Man": 31.784191084563577,
+    "Woman": 26.09558696076284
+   }
+  },
+  "default_among_users": {
+   "Man": 67.634696187734,
+   "Woman": 67.62574915655112
+  },
+  "barriers": {
+   "Man": {
+    "Affordability": 29.5,
+    "Trust": 25.5,
+    "Relevance/Suitability": 23.2,
+    "Eligibility": 8.5,
+    "Awareness": 7.8,
+    "Religion": 3.3,
+    "Other": 1.7,
+    "Charges/pricing": 0.4,
+    "Service quality": 0.1
+   },
+   "Woman": {
+    "Affordability": 32.6,
+    "Trust": 25.3,
+    "Relevance/Suitability": 21.5,
+    "Awareness": 7.4,
+    "Eligibility": 6.9,
+    "Religion": 4.1,
+    "Other": 1.9,
+    "Charges/pricing": 0.2,
+    "Service quality": 0.1
+   }
+  }
+ },
+ "adjusted": {
+  "odds_ratio_women": 0.7235311328258128,
+  "ci": [
+   0.6795204892532205,
+   0.770392222821003
+  ],
+  "odds_ratio_weighted": 0.7655162626436253
+ },
+ "models": {
+  "with_gender": {
+   "intercept": -0.4436523629249431,
+   "coef": {
+    "age:26-35": 0.7163457915315526,
+    "age:36-45": 0.5739710622804437,
+    "age:46-55": 0.2848842004454981,
+    "age:Above 55": -0.8683694060678794,
+    "county:Bomet": -0.5732154581652469,
+    "county:Bungoma": 0.11400748705235858,
+    "county:Busia": -0.3032103366241868,
+    "county:Elgeyo-Marakwet": 0.6242328892824803,
+    "county:Embu": -0.04947066771110192,
+    "county:Garissa": -1.6623514255650411,
+    "county:Homabay": 0.1024401477551809,
+    "county:Isiolo": -0.42079130628414496,
+    "county:Kajiado": 0.16724753065614006,
+    "county:Kakamega": 0.464005906219291,
+    "county:Kericho": -0.03773747212849018,
+    "county:Kiambu": 0.4954832611844018,
+    "county:Kilifi": -0.802434770762245,
+    "county:Kirinyaga": -0.179315750863206,
+    "county:Kisii": 0.27361805920608195,
+    "county:Kisumu": -0.08595058328809693,
+    "county:Kitui": -0.36676511151449853,
+    "county:Kwale": -0.12477136304250372,
+    "county:Laikipia": -0.33623055832425525,
+    "county:Lamu": -1.641327409892006,
+    "county:Machakos": 0.23062457497521321,
+    "county:Makueni": -0.28281624016333,
+    "county:Mandera": -1.3768028527920977,
+    "county:Marsabit": -1.7501251501806274,
+    "county:Meru": 0.10645272861459065,
+    "county:Migori": -0.012002473937576516,
+    "county:Mombasa": 0.05141825962504828,
+    "county:Murang'a": -0.07262603628016898,
+    "county:Nairobi City": 0.2718247695869715,
+    "county:Nakuru": -0.05978541238717316,
+    "county:Nandi": 0.6035368868615476,
+    "county:Narok": -0.24351114690413433,
+    "county:Nyamira": -0.7082621894457499,
+    "county:Nyandarua": -0.4951194413422878,
+    "county:Nyeri": 0.08502939132138142,
+    "county:Samburu": -0.5387805677766357,
+    "county:Siaya": -0.06272022511704374,
+    "county:Taita-Taveta": -0.30710962553647625,
+    "county:Tana River": -1.694489904627491,
+    "county:Tharaka-Nithi": -0.01837684086361506,
+    "county:Trans Nzoia": 0.3544115170295962,
+    "county:Turkana": -0.5564090721342042,
+    "county:Uasin Gishu": 0.6125912350415661,
+    "county:Vihiga": 0.3742874601500462,
+    "county:Wajir": -1.472617953810459,
+    "county:West Pokot": -0.6942339867180445,
+    "gender:Woman": -0.31065515241969666
+   },
+   "auc": 0.6961855844908225,
+   "accuracy": 0.638922640745241,
+   "fairness": {
+    "Woman": {
+     "selection": 0.3972089857045609,
+     "tpr": 0.574167507568113,
+     "fpr": 0.3071391884951207
+    },
+    "Man": {
+     "selection": 0.536,
+     "tpr": 0.6886446886446886,
+     "fpr": 0.43014394580863674
+    },
+    "disparate_impact": 0.7410615404935837,
+    "tpr_gap_pp": 11.447718107657568,
+    "fpr_gap_pp": 12.300475731351607
+   }
+  },
+  "without_gender": {
+   "intercept": -0.6147170649831135,
+   "coef": {
+    "age:26-35": 0.6926072213830516,
+    "age:36-45": 0.5720008240965688,
+    "age:46-55": 0.28729794313107493,
+    "age:Above 55": -0.8689571054773165,
+    "county:Bomet": -0.5610588839874913,
+    "county:Bungoma": 0.10201510104316089,
+    "county:Busia": -0.32046943444138953,
+    "county:Elgeyo-Marakwet": 0.6213820392698508,
+    "county:Embu": -0.036544412129672695,
+    "county:Garissa": -1.6491130184498968,
+    "county:Homabay": 0.0803354052177765,
+    "county:Isiolo": -0.42363069038093504,
+    "county:Kajiado": 0.1581700572703805,
+    "county:Kakamega": 0.4488860133999683,
+    "county:Kericho": -0.047932559571135874,
+    "county:Kiambu": 0.5285392378304781,
+    "county:Kilifi": -0.8100169444759526,
+    "county:Kirinyaga": -0.18488515763966187,
+    "county:Kisii": 0.26079803294570336,
+    "county:Kisumu": -0.10870772452130313,
+    "county:Kitui": -0.3687741806155559,
+    "county:Kwale": -0.12820260089622107,
+    "county:Laikipia": -0.3344490268561631,
+    "county:Lamu": -1.6191324847343842,
+    "county:Machakos": 0.23916713142483076,
+    "county:Makueni": -0.306313057223104,
+    "county:Mandera": -1.3826660012780037,
+    "county:Marsabit": -1.7152879566630879,
+    "county:Meru": 0.11530956954387876,
+    "county:Migori": -0.025498246564189343,
+    "county:Mombasa": 0.04482685749210131,
+    "county:Murang'a": -0.06776193875730648,
+    "county:Nairobi City": 0.2721709052400024,
+    "county:Nakuru": -0.05788640666524665,
+    "county:Nandi": 0.6073866728316045,
+    "county:Narok": -0.24944561226563633,
+    "county:Nyamira": -0.7258074578242315,
+    "county:Nyandarua": -0.5072012991738314,
+    "county:Nyeri": 0.07529374809999263,
+    "county:Samburu": -0.5681157350065267,
+    "county:Siaya": -0.09747612650810931,
+    "county:Taita-Taveta": -0.3069566920801298,
+    "county:Tana River": -1.646896400483584,
+    "county:Tharaka-Nithi": -0.00852967209117497,
+    "county:Trans Nzoia": 0.3467162392672635,
+    "county:Turkana": -0.6003215219168718,
+    "county:Uasin Gishu": 0.6129339534660225,
+    "county:Vihiga": 0.36275084617157094,
+    "county:Wajir": -1.467700686523941,
+    "county:West Pokot": -0.7119420116740265
+   },
+   "auc": 0.6924418193892978,
+   "accuracy": 0.644390441474281,
+   "fairness": {
+    "Woman": {
+     "selection": 0.4639210347174949,
+     "tpr": 0.6659939455095862,
+     "fpr": 0.3610683102208526
+    },
+    "Man": {
+     "selection": 0.4575,
+     "tpr": 0.6178266178266179,
+     "fpr": 0.34631668077900085
+    },
+    "disparate_impact": 1.0140350485628304,
+    "tpr_gap_pp": -4.816732768296839,
+    "fpr_gap_pp": -1.4751629441851766
+   }
+  }
+ },
+ "sweep": {
+  "with_gender": [
+   {
+    "thr": 0.2,
+    "disparate_impact": 0.8600218468504124,
+    "tpr_gap_pp": 3.1149700170890915
+   },
+   {
+    "thr": 0.25,
+    "disparate_impact": 0.9028413823925207,
+    "tpr_gap_pp": 1.0301504751555224
+   },
+   {
+    "thr": 0.3,
+    "disparate_impact": 0.9048737409946955,
+    "tpr_gap_pp": -1.1767691888781684
+   },
+   {
+    "thr": 0.35,
+    "disparate_impact": 0.7983799251030862,
+    "tpr_gap_pp": 6.116834169306418
+   },
+   {
+    "thr": 0.39999999999999997,
+    "disparate_impact": 0.7410615404935837,
+    "tpr_gap_pp": 11.447718107657568
+   },
+   {
+    "thr": 0.44999999999999996,
+    "disparate_impact": 0.6573154052247987,
+    "tpr_gap_pp": 17.02280229020895
+   },
+   {
+    "thr": 0.49999999999999994,
+    "disparate_impact": 0.4936325383460921,
+    "tpr_gap_pp": 21.37688525175912
+   },
+   {
+    "thr": 0.5499999999999999,
+    "disparate_impact": 0.37984130081494577,
+    "tpr_gap_pp": 19.82174121427401
+   },
+   {
+    "thr": 0.5999999999999999,
+    "disparate_impact": 0.47435846098401657,
+    "tpr_gap_pp": 7.5077406056215334
+   }
+  ],
+  "without_gender": [
+   {
+    "thr": 0.2,
+    "disparate_impact": 0.9946855496816613,
+    "tpr_gap_pp": -2.7730650334081175
+   },
+   {
+    "thr": 0.25,
+    "disparate_impact": 0.9961040409517987,
+    "tpr_gap_pp": -5.202992993103983
+   },
+   {
+    "thr": 0.3,
+    "disparate_impact": 1.010756464994665,
+    "tpr_gap_pp": -6.252487281750652
+   },
+   {
+    "thr": 0.35,
+    "disparate_impact": 1.0115367026125295,
+    "tpr_gap_pp": -6.036625108269911
+   },
+   {
+    "thr": 0.39999999999999997,
+    "disparate_impact": 1.0140350485628304,
+    "tpr_gap_pp": -4.816732768296839
+   },
+   {
+    "thr": 0.44999999999999996,
+    "disparate_impact": 1.0141362027715077,
+    "tpr_gap_pp": -2.3365355353246353
+   },
+   {
+    "thr": 0.49999999999999994,
+    "disparate_impact": 1.0303790567607567,
+    "tpr_gap_pp": -1.31143662929738
+   },
+   {
+    "thr": 0.5499999999999999,
+    "disparate_impact": 1.0061862827790269,
+    "tpr_gap_pp": -0.985672025026213
+   },
+   {
+    "thr": 0.5999999999999999,
+    "disparate_impact": 1.1898564735628765,
+    "tpr_gap_pp": -2.643695580123431
+   }
+  ]
+ }
+}
